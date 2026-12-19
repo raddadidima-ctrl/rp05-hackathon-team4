@@ -20,5 +20,6 @@ A rule checker for school hackathon team sign-ups. It accepts valid teams, rejec
 
 - Dima Fahad Alraddadi — Product Owner
 - Dina — Software Developer
+- leen — Software Developer
 - Linda — QA Tester
 - Maladh — QA Engineer
