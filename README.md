@@ -16,6 +16,13 @@ A rule checker for school hackathon team sign-ups. It accepts valid teams, rejec
 2. Make your change, commit with a message that says what changed, then push the branch and open a pull request using the template.
 3. A teammate reviews the pull request and approves it before it is merged into `main` — nobody merges her own pull request.
 
+## Test cases
+
+- TC1: A team of 3 members with a designer, registering 48 hours before the deadline — `True`.
+- TC2: A team of 2 members — `False`.
+- TC3: A team of 2 members after 23 hours — `"waiting"`.
+- TC4: A team of 2 members after 24 hours — `"cancelled"`.
+
 ## Team
 
 - Dima Fahad Alraddadi — Product Owner
